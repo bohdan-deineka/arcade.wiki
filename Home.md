@@ -1,3 +1,5 @@
+### Transfered from my another private GitHub: **python-arcade**
+
 1. Skład grupy: Bohdan Deineka, Bartłomiej Kuźba, Bartłomiej Matuszewski
 2. Temat projektu: Gra platformowa
 3. Rodzaj aplikacji: desktopowa
